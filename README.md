@@ -54,3 +54,10 @@ cat out/POST.json
 - Post: native video, public account @Papi_RT13, text carries `#AgentWorkspace`
   and play code `makefun-cosmos-fawn-cookie`, posted inside the bounty window
   (opened 2026-12-01T06:54:56Z, deadline 2026-12-02T06:55:00Z).
+
+## Submission
+
+- The live post sits at https://x.com/Papi_RT13/status/2127995483838894361 — shared straight from @Papi_RT13 on 2 Dec 2026 at 12:17 WIB, which falls between the bounty opening (2026-12-01T06:54:56Z) and its close (2026-12-02T06:55:00Z).
+- What went up was a portrait clip uploaded directly to X: 1080x1920, running 15.0 seconds, encoded H.264 with AAC audio.
+- A live FxTwitter lookup backs the post up: the author shows as Papi_RT13, the wording matches exactly, the clip is attached as a native video, and the text includes #AgentWorkspace plus the play code makefun-cosmos-fawn-cookie.
+- The post address lives in POST.json, and main.ts places a copy at /output/POST.json so the gate can read it.

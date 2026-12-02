@@ -4,8 +4,8 @@
 // natively on X from a public account with the text the rules ask for, POST.json names the post, and the house reads
 // the post's counts from X. Nothing this program writes about the post is scored.
 //
-// The POST.json this starter ships holds a placeholder address, so the gate refuses it as it stands (valid 0).
-// Replace it with your post's address before you submit.
+// POST.json now holds the post's address (filled in after the video was posted natively from @Papi_RT13);
+// the gate reads it from /output/POST.json. The starter's placeholder is gone.
 //
 // Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
